@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Einstellung des Datensatzes zum DD.MM.YYYY**
+> 
+> Mit dem Ende der COVID-19-Pandemie wurde die COVID-19-Berichterstattung und COVID-19-Datenveröffentlichungen des Robert Koch-Instituts an die bestehende Surveillance akuter Atemwegsinfektionen und die Berichterstattung zu Influenza und RSV angeglichen. Daher wurde die Aktualisierung dieses Datensatzes eingestellt.
+> 
+> Die am DD.MM.YYYY publizierten Daten repräsentieren den finalen Datenstand dieses Datensatzes. 
+> Weitere Informationen dazu finden Sie unter [https://github.com/orgs/robert-koch-institut/discussions/1](https://github.com/orgs/robert-koch-institut/discussions/1).
+
+---------
+
 > [!Tip]  
 > **SARS-CoV-2 Infektionen in Deutschland Archiv und Hintergrundinformationen**
 >
