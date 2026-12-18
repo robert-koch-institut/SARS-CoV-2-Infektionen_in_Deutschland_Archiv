@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Einstellung des Datensatzes am 18.12.2026**
+> 
+> Die Berichterstattung der für die epidemiologische Überwachung besonders relevanten Erreger akuter Atemwegserkrankungen (SARS-CoV-2, Influenzaviren, RSV) wurde Ende 2026 angeglichen. Daher wurden einige COVID-19-Datenveröffentlichungen des Robert Koch-Instituts und damit die Aktualisierung dieses Datensatzes eingestellt.
+> 
+> Die am 18.12.2026 publizierten Daten repräsentieren den finalen Datenstand dieses Datensatzes. 
+> Weitere Informationen dazu finden Sie unter [https://github.com/orgs/robert-koch-institut/discussions/1](https://github.com/orgs/robert-koch-institut/discussions/1).
+
+---------
+
 > [!Tip]  
 > **SARS-CoV-2 Infektionen in Deutschland Archiv und Hintergrundinformationen**
 >
